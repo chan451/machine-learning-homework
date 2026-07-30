@@ -1,0 +1,15 @@
+{
+  "name": "助手",
+  "limit_words": "100",
+  "current_session": "2026-07-30_15-55-11",
+  "message": [
+    {
+      "role": "user",
+      "content": "你好吖"
+    },
+    {
+      "role": "assistant",
+      "content": "你好呀！😊 今天有什么可以帮你的吗？尽管告诉我，我们一起解决问题！"
+    }
+  ]
+}

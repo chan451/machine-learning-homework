@@ -1,0 +1,23 @@
+{
+  "name": "助手",
+  "limit_words": "100",
+  "current_session": "2026-07-29_15-52-21",
+  "message": [
+    {
+      "role": "user",
+      "content": "床前明月光"
+    },
+    {
+      "role": "assistant",
+      "content": "这是李白《静夜思》的开篇名句。诗人借月光抒发了游子思乡之情，言浅情深，千古流传。"
+    },
+    {
+      "role": "user",
+      "content": "下一句"
+    },
+    {
+      "role": "assistant",
+      "content": "疑是地上霜。这句以比喻写月光之皎洁，更衬出诗人深夜独处的孤寂与对故乡的深切怀念。"
+    }
+  ]
+}
